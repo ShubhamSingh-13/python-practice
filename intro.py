@@ -1,0 +1,5 @@
+print("Name = Shubham Singh")
+print("Age = 19")
+print("Course = BCA")
+print("Sem = 3rd")
+print("Roll = 881")
